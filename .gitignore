@@ -1,0 +1,9 @@
+# Scan results
+airgeedron_*
+*.txt
+*.html
+!README.md
+
+# OS files
+.DS_Store
+Thumbs.db
